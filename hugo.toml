@@ -1,0 +1,6 @@
+author = 'Lee Kwang Chin'
+baseURL = 'https://easesudoku.echin.net/'
+copyright = 'Copyright © 2026 eChin Network. All rights reserved.'
+languageCode = 'en-us'
+title = 'EaseSudoku'
+theme = 'paper'
