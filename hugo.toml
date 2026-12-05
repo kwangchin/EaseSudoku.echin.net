@@ -4,3 +4,7 @@ copyright = 'Copyright © 2026 eChin Network. All rights reserved.'
 languageCode = 'en-us'
 title = 'EaseSudoku'
 theme = 'paper'
+
+# Allow the raw HTML used on the home page (App Store badge + screenshot row).
+[markup.goldmark.renderer]
+unsafe = true
