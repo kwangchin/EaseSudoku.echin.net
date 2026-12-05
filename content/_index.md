@@ -47,36 +47,22 @@ EaseSudoku speaks **English, German, Spanish, French, Japanese, and Simplified C
 ### Feature release!
 
 #### Added features:
-- New puzzle modes:
-    - Diagonal: both long diagonals must also hold every number once
-    - Jigsaw: irregular regions take the place of the boxes
-    - Killer: dashed cages whose numbers add up to the total in their corner, with no repeats
+- Killer Sudoku:
+    - Dashed cages show a total in their corner; the numbers in each cage add up to it, with no repeats
+    - Cage-sum hints, and a Killer section on the How to Play page
+- More ways to play:
+    - A Daily Puzzle for every mode: Classic, Diagonal, Jigsaw, and Killer
     - Diagonal and Jigsaw on 4×4 and 6×6 boards as well as 9×9
-    - A Daily Puzzle for every mode, and separate statistics for each
     - Custom puzzle entry for Diagonal and Jigsaw, with a choice of Jigsaw layout
-- Step-by-step hints:
-    - Hints first show where to look, then explain the technique one step at a time, then place the number
-    - A wrong entry is pointed out before anything else
-    - New techniques: pointing pairs and triples, box/line reduction, naked and hidden pairs and triples, X-Wing, Swordfish, XY-Wing, X-Chain, and cage sums for Killer
-- Learn to play:
-    - A short intro on first launch
-    - A "How to play" page covering the rules, notes, hints, each mode, and every technique, with an example board for each
-    - "Try it" practice boards to find each technique's move yourself
-- Languages:
-    - German, Spanish, French, Japanese, and Simplified Chinese, including the widget and Siri
-- Accessibility:
-    - Full VoiceOver support: cells read their position, number, notes, and hint marks, and the keypad and controls are labelled
+- Smarter hints:
+    - New techniques: Swordfish, XY-Wing, and X-Chain
+    - "Try it" practice boards on the How to Play page to find each technique's move yourself
 - Siri, Shortcuts & widget:
     - Start a new game or today's Daily Puzzle in any mode
     - Choose which mode's Daily Puzzle the widget shows
-- iPad & Mac:
-    - Play with a hardware keyboard: arrows to move, numbers to enter, Shift+number for notes
-    - Menu-bar commands with keyboard shortcuts
-    - In landscape and wide windows, the keypad and actions sit beside the board
-- Quality of life:
-    - Asks before abandoning a game in progress
-    - Undo history is kept when you leave and reopen the app
-    - The app version is shown in Settings
+    - The widget and Siri phrases are translated into all six languages
+- Accessibility:
+    - Full VoiceOver support: cells read their position, number, notes, and hint marks, and every control is labelled
 
 ---
 
@@ -85,8 +71,19 @@ EaseSudoku speaks **English, German, Spanish, French, Japanese, and Simplified C
 ### Feature release!
 
 #### Added features:
-- Hint technique overlay:
-    - Hints briefly highlight the cells that justify the deduction, so you learn the technique
+- New puzzle types:
+    - Jigsaw Sudoku: irregular regions take the place of the 3×3 boxes
+    - Diagonal Sudoku: both main diagonals must also hold 1–9
+    - Separate statistics and history for each
+- Step-by-step hints:
+    - Hints walk you through the reasoning one step at a time, from singles up to pairs, triples, and X-Wing
+    - A wrong entry is pointed out first
+    - Hints highlight the cells that justify each deduction
+- Learn as you play:
+    - A How to Play page explaining each technique with illustrated examples
+    - A short introduction on first launch
+- Now in 6 languages:
+    - English, German, Spanish, French, Japanese, and Simplified Chinese
 - Auto-fill pencil marks:
     - A single "Fill" action pencils every legal candidate into all empty cells, in one undoable step
 - Timer visibility & record pace:
@@ -103,6 +100,13 @@ EaseSudoku speaks **English, German, Spanish, French, Japanese, and Simplified C
     - Trend chart of recent completion times per difficulty
 - Daily puzzle widget:
     - Home Screen widget showing today's daily puzzle status
+- iPad, Mac & iPhone Duo:
+    - Play with a hardware keyboard, with game commands in the menu bar
+    - The keypad and actions sit beside the board in landscape, on an unfolded iPhone Duo, and in wide windows
+- Quality of life:
+    - You're asked before a new game replaces one in progress
+    - Undo history is kept when you close and reopen the app
+    - The app version is shown in Settings
 
 ---
 
